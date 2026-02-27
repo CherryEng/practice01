@@ -1,0 +1,30 @@
+@charset "utf-8";
+
+/* タイトル・ボタンWebFonts */
+/* Mochiy Pop P One */
+
+/* 背景画像の指定 */
+body{
+    background-image: url(../image/img_background.png);
+}
+/* 文字の基本設定 */
+html {
+    font-size: 16px;
+    line-height: 2;
+    letter-spacing: 0.03em;
+}
+p {
+    font-size: 1.5rem;
+    font-family: "Mochiy Pop P One", sans-serif;
+}
+
+/* レイアウト設定 */
+body {
+    padding: 2rem;
+}
+header {
+    margin-bottom: 4rem;
+}
+img {
+    width: 100%;
+}
